@@ -23,3 +23,21 @@ a real comedic idea — the owner gets coffee and stand-ups while the cat gets o
 deadpan closing punch):
 
 One star. Breakfast was due at seven. It is now nine. He has had three coffees and two stand-ups. I have had promises.
+
+## Catatan peninjauan
+Hasil uji (`MAKEFUN_OUTPUT_DIR=/tmp/cat-out python3 main.py`, dua kali, dan sekali lagi setelah main.py diberi docstring):
+keluaran byte-identik setiap kali, 119 byte termasuk newline akhir (118 karakter isi), satu baris, UTF-8,
+tidak kosong. Lolos gerbang kontes dengan sisa 12 karakter.
+
+Penilaian jujur entri ini sebagai ulasan bintang satu dari seekor kucing:
+- **Apakah lucu?** Cukup, dalam kelas deadpan: "I have had promises" memang pukulan yang mendarat dan
+  "Breakfast was due at seven. It is now nine." langsung membangun si kucing sebagai makhluk yang
+  mengukur dunia dengan jam makan. Kekuatannya ada di satu ide, sesuai kriteria.
+- **Apakah tepat sasaran?** Sebagian. Suara kucingnya kuat di kalimat mari dan penutup, tapi "three coffees
+  and two stand-ups" lebih terasa keluhan karyawan/istri daripada kucing — kata "stand-ups" rapi, tetapi
+  sedikit kaku untuk mulut kucing. Bisnis khas kucing (keyboard, kotak, pangkuan, diabaikan) hanya hadir
+  lewat implikasi "promises", tidak muncul secara eksplisit seperti yang diminta kriteria.
+- **Risiko penilaian juri:** sedang. Kalau juri menilai "klarifikasi suara kucing" dan "detail kantor rumah
+  yang khas" secara ketat, entri ini mungkin kalah dari entri yang langsung menempatkan kucing di atas
+  keyboard atau di rapat video. Humornya halus, bukan tawa langsung, jadi bergantung pada selera juri.
+- **Kecocokan bukti:** panjang, format, dan determinisme keluaran aman. Baris `main.py` tidak diubah.
