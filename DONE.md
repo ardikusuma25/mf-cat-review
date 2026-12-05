@@ -18,3 +18,6 @@ One star. Breakfast was due at seven. It is now nine. He has had three coffees a
 No submission was made.
 
 Review (six-step pass) completed on 2026-12-05: output tested twice and again after docstrings, byte-identical; NOTES.md has a review section. See commits Steps 7-10.
+
+## Revisi 5 Des 2026
+Baris diganti: ulasan lama soal sarapan telat -> ulasan tentang setup kerja dari rumah (meja, layar kedua, kursi lumbar untuk dia; kotak kemasan untuk kucingnya). Alasan: kriteria pertama juri menilai ketepatan subjek — ulasan harus tentang setup kerja dari rumah, dengan benda kantor yang disebut namanya.

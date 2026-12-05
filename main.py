@@ -17,7 +17,7 @@ Why the line is written the way it is (see NOTES.md for the full reasoning):
 import os
 
 # The review, exactly as judged in NOTES.md. Keep terse: every word is a punch line.
-LINE = "One star. Breakfast was due at seven. It is now nine. He has had three coffees and two stand-ups. I have had promises."
+LINE = "One star. Desk, second screen, lumbar chair — for him. The box it came in — for me. I sleep in the box."
 
 
 def write_entry():
